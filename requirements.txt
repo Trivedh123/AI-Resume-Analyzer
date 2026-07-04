@@ -1,0 +1,6 @@
+flask   # flask framework 
+spacy   # for text reading out 
+pdfplumber # to extract the data from pdf 
+python-docx # to read docz files 
+scikit-learn # for tokenization 
+nltk # for processing the text 

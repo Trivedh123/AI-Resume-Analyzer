@@ -1,0 +1,42 @@
+--------------------Resume--------------
+                        |
+                        |
+                        |
+                        |
+                        >resume text extraction -----> skill extraction -------
+                                                                 |       
+
+
+------------------Job description --------------Skill comparision
+                         |
+                         |
+Dashboard                |
+                      Ats Score 
+                         |
+                      skill Gap
+                         |
+                    missing skills 
+                         |
+                     Suggestions 
+
+
+
+
+resume-analyzer/
+│
+├── app.py
+├── skills.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── uploads/
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   └── style.css
+│
+└── screenshots/
+    └── home.png
